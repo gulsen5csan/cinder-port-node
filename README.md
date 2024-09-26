@@ -3,3 +3,7 @@
 Scratch notes for a small helper.
 
 Keep changes small. Notes stay in this README.
+
+## Layout
+
+Keep the public surface small. Internal helpers stay in `src/` or `internal/`.
