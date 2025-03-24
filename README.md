@@ -21,3 +21,5 @@ Defaults live in `config.json` when that file exists.
 Timeouts are in milliseconds.
 
 Updated 20.
+
+Updated 28.
